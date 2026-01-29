@@ -11,8 +11,9 @@ A collaboration between [DaSCI](https://dasci.es/) and [CIMCYC](https://cimcyc.u
 
 The pipeline preprocesses multi-session infant EEG recordings (EEGLAB `.set` files), trains self-supervised backbones (SimCLR, Autoencoder, Masked Autoencoder, Triplet Loss), and evaluates the learned representations on downstream regression tasks (age prediction, IQ estimation) via linear probing or fine-tuning. Classical baselines (PCA, fully-supervised) are included for comparison.
 
-![Overview of the learning pipelines: (A) self-supervised contrastive pretraining, (B) self-supervised generative pretraining and (C) downstream task training](scheme.png)
+Overview of the learning pipelines: (A) self-supervised contrastive pretraining, (B) self-supervised generative pretraining and (C) downstream task training.
 
+![image](scheme.png)
 
 ## Dataset
 
